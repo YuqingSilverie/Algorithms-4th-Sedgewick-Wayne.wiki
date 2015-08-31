@@ -11,3 +11,18 @@ int randomWithRange(int min, int max)
    return (int)(Math.random() * range) + min;
 }
 ```
+######2. To initialized an array, define it at the beginning and initialized in constructor.
+```
+public class RandomizedQueue<Item> implements Iterable<Item> {
+	private ArrayList<Item> ar;
+	// construct an empty queue
+	public RandomizedQueue()  {
+	  // create an empty queue
+           this.ar = new ArrayList<Item>();
+        }		
+}
+```
+this.ar.remove(rdm);
+```
+
+#####3. 
