@@ -10,3 +10,20 @@ _The slopeTo() method should return the slope between the invoking point (x0, y0
 
 * How to use positive zero?
 * both -1.0/0.0 and 0.0/0.0 are treated as Negative infinity? 
+
+
+
+#Java Programming Problems Met:
+##### What is Comparator SLOPE_ORDER
+I learned from the following link:
+> http://stackoverflow.com/questions/24829635/does-arrays-sortpointsbyslope-p-slope-order-depend-upon-what-pointsbyslope
+
+
+##### How to use Comparator SLOPE_ORDER
+> http://www.cnblogs.com/xudong-bupt/p/3168618.html
+
+Should use the rewrite Comparator as following statements
+
+1.  `public static<T> void sort(T[] a，Comparator c) ` 根据指定比较器产生的顺序对指定对象数组进行排序。
+
+2. `public static<T> void sort(T[] a，int fromIndex，int toIndex，Comparator c) ` 根据指定比较器产生的顺序对指定对象数组的指定范围进行排序。　
