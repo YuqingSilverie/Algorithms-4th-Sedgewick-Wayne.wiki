@@ -193,6 +193,7 @@ Sorting:
  *  include any help from people (including course staff, lab TAs,
  *  classmates, and friends) and attribute them by name.
  *****************************************************************************/
+
 TA Lucas told me to use Stack to achieve the Iterable<PointSequence> property.
 
 TA Hoang helped me with optimizing my data structure in the following aspect:
@@ -238,6 +239,7 @@ So should I partite them?
  *  the protocol as described on the assignment page. Give one
  *  sentence explaining what each of you contributed.
  *****************************************************************************/
+
 I have no partner in this assignment
 
 
@@ -250,6 +252,7 @@ I have no partner in this assignment
  *  on how much you learned from doing the assignment, and whether    
  *  you enjoyed doing it.                                             
  *****************************************************************************/
+
 The problem we discussed in Lab seems very misleading in FastCollinearPoint,
 because we can avoid anagrams and substring problem in the very beginning, 
  
