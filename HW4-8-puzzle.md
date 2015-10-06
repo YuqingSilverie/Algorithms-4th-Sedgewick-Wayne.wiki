@@ -3,3 +3,21 @@
 count the number and its index, if (number > index) numOfInversion = number - index;
  
 for example the `1 2 3 4 6 5 7 8` the number of inversion is 1 because 6 is in the position of 5, and 6-5 = 1.
+
+##### 2. Copy the pointer of double array instead of the element
+I have the following code
+
+```
+if (blankrow != 0) {
+    		int[][] neighborbrd1 = new int[N][N];
+    		neighborbrd1 = originalbrd;
+    		neighborbrd1[blankrow][blankcol] = neighborbrd1[blankrow - 1][blankcol];
+    		neighborbrd1[blankrow - 1][blankcol] = 0;
+    		Board tempbrd = new Board(neighborbrd1);
+                tempbrd.toString();
+
+    		brdstack.push(tempbrd);
+    	}
+```
+
+But the neighbordbrd1 can not be printed out, because in `neighborbrd1 = originalbrd;`I just copy the pointer by using = for double array instead of the actual elements.
