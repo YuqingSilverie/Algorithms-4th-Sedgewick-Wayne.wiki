@@ -21,3 +21,25 @@ if (blankrow != 0) {
 ```
 
 But the neighbordbrd1 can not be printed out, because in `neighborbrd1 = originalbrd;`I just copy the pointer by using = for double array instead of the actual elements.
+
+######It turns out that make the `neighborbrd` initialization in the if statement is useful and can avoid the same name board because it is a part variable
+
+COPY THE LATEST CODE HERE:
+
+```
+if (blankrow != 0) {
+        	int[][] neighborbrd = makeCopy();	
+    		neighborbrd[blankrow][blankcol] = neighborbrd[blankrow - 1][blankcol];
+    		neighborbrd[blankrow - 1][blankcol] = 0;
+    		
+    		Board tempbrd = new Board(neighborbrd);
+    		System.out.println("1: "+neighborbrd[blankrow - 1][blankcol]);
+    		System.out.println(tempbrd.toString());
+    		brdstack.push(tempbrd);
+    	}
+```
+
+
+##### 3. How to copy 2d array?
+The double array (2d array) in Java cannot be copied by = because that only copies the reference.
+> http://stackoverflow.com/questions/5617016/how-do-i-copy-a-2-dimensional-array-in-java
