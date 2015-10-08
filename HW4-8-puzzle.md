@@ -45,7 +45,7 @@ The double array (2d array) in Java cannot be copied by = because that only copi
 > http://stackoverflow.com/questions/5617016/how-do-i-copy-a-2-dimensional-array-in-java
 
 
-##### 4. initialize variables with method
+##### ??4. initialize variables with method
 
 ```
 private class SearchNode implements Comparable<SearchNode> {
@@ -56,3 +56,7 @@ private class SearchNode implements Comparable<SearchNode> {
 ```
 
 The priority has problem that `java.lang.NullPointerException`
+
+##### ?? 5. delMin() while get the neighbor boards, where are these previous Node stored?
+
+##### 6.
