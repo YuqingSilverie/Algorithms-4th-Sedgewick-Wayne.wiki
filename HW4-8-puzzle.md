@@ -43,3 +43,16 @@ if (blankrow != 0) {
 ##### 3. How to copy 2d array?
 The double array (2d array) in Java cannot be copied by = because that only copies the reference.
 > http://stackoverflow.com/questions/5617016/how-do-i-copy-a-2-dimensional-array-in-java
+
+
+##### 4. initialize variables with method
+
+```
+private class SearchNode implements Comparable<SearchNode> {
+		Board board;
+		int moves = 0;
+		int priority = board.manhattan();
+		SearchNode prevNode;	
+```
+
+The priority has problem that `java.lang.NullPointerException`
