@@ -65,9 +65,15 @@ They will be in memory, will not be deleted. We don't need a stack or queue to s
 
 No. Will not be influenced! But WHY?
 
-##### ?? 7. Another possibility is we have the SearchNode with same Priority(). How could the minPQ() algorithms pick one?
+##### ? 7. Another possibility is we have the SearchNode with same Priority(). How could the minPQ() algorithms pick one?
 
-#####?? 8. Do we have a way to make Queue or Stack in reverse order without use extra memories?
+##### 8. Do we have a way to make Queue or Stack in reverse order without use extra memories?
+
+> http://stackoverflow.com/questions/1098117/can-one-do-a-for-each-loop-in-java-in-reverse-order
+
+> http://stackoverflow.com/questions/2102499/iterating-through-a-list-in-reverse-order-in-java
+
+#####?? 9. If we use iterable for Queue and Stack, will it iterable from the end and the beginning?
 
 
 
