@@ -62,7 +62,9 @@ The priority has problem that `java.lang.NullPointerException`
 They will be in memory, will not be deleted. We don't need a stack or queue to store them.
 
 ##### 6. Will the same name variable that influence with each other in different IF Statement
-.
+
+No. Will not be influenced! But WHY?
+
 ##### ?? 7. Another possibility is we have the SearchNode with same Priority(). How could the minPQ() algorithms pick one?
 
 #####?? 8. Do we have a way to make Queue or Stack in reverse order without use extra memories?
@@ -73,3 +75,5 @@ They will be in memory, will not be deleted. We don't need a stack or queue to s
 ##### If I set all puzzles as solvable, I can get the right solution of the solvable puzzle. It can be considered as a way of DEBUGGING!!!
 
 ##### Forgot the blank square situation in get Inversion numbers. Please Write Down our mistakes ever made and recheck them if we are stamped
+
+##### If original puzzle is solvable, there is no way that their neighbors or the neighbors of neighbors become unsolvable puzzle.
