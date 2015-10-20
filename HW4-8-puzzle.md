@@ -168,4 +168,14 @@ But traverse every node in PQ cost time and memory. We just check the parentNode
 		}
 		return stackSearchNodes;
 	}
-···
+```
+以上也不够好，没必要check nb==initialBoard因为它的neighbor board不可能等于它自己。看For loop应该如下
+```
+for (Board nb : stackNbrBoards) {
+ if (parentNode.prevNode != null && parentNode.prevNode.board.equals(nb)) { //avoid some duplicates in PQ  
+	continue;
+ }
+ SearchNode tempSearchN = new SearchNode(nb, parentNode);
+ stackSearchNodes.push(tempSearchN);
+}
+```
